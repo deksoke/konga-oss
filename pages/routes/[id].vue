@@ -169,8 +169,8 @@ async function submit() {
       paths: form.paths.map(String),
       methods: form.methods.map(String),
       protocols,
-      snis: form.snis.map(String),
-      headers: chipsToHeaders(form.headers) ?? {},
+      snis: form.snis.length ? form.snis.map(String) : null,
+      headers: chipsToHeaders(form.headers) ?? null,
       path_handling: form.path_handling,
       https_redirect_status_code:
         form.https_redirect_status_code == null ? undefined : Number(form.https_redirect_status_code),
