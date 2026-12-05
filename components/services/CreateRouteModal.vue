@@ -85,6 +85,8 @@ async function submit() {
       methods: form.methods.map(String),
       hosts: form.hosts.map(String),
       protocols: form.protocols.map(String),
+      snis: null,
+      headers: null,
       strip_path: form.strip_path,
       preserve_host: form.preserve_host,
       tags: form.tags.map(String)
